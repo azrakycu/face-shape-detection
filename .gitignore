@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets / local config
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Archives
+*.zip
+
+# Dataset images (not redistributed, see data/README.md)
+data/raw/
+data/processed/
+
+# Large generated outputs (re-created by the pipeline)
+outputs/landmarks/
+outputs/overlays/
+outputs/reports/confusion_rf.png
+
+# Personal demo photos (not published)
+demo/*
+!demo/README.md
+docs/*.pdf
